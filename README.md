@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0075-sort-colors](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0075-sort-colors/) | Medium |
+| [0136-single-number](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0136-single-number/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0283-move-zeroes/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0643-maximum-average-subarray-i/) | Easy |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0136-single-number](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0136-single-number/) | Easy |
 | [0191-number-of-1-bits](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0191-number-of-1-bits/) | Easy |
 | [0231-power-of-two](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0231-power-of-two/) | Easy |
 ## Recursion
