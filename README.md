@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0007-reverse-integer](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0007-reverse-integer/) | Medium |
+| [0231-power-of-two](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0231-power-of-two/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -177,4 +178,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0191-number-of-1-bits](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0191-number-of-1-bits/) | Easy |
+| [0231-power-of-two](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0231-power-of-two/) | Easy |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0231-power-of-two](https://github.com/IshaSavaliya25/leet_code_Problems/tree/main/0231-power-of-two/) | Easy |
 <!---LeetCode Topics End-->
